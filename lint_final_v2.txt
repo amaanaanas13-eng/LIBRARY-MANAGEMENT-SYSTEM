@@ -1,0 +1,29 @@
+﻿
+C:\Projects\LibraryProject\frontend\src\pages\admin\AdminAddStaff.js
+  2:24  warning  'Card' is defined but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\admin\AdminBooks.js
+  2:56  warning  'Col' is defined but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\admin\AdminIssueReturn.js
+  18:10  warning  'activeTab' is assigned a value but never used     no-unused-vars
+  18:21  warning  'setActiveTab' is assigned a value but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\staff\StaffIssueBook.js
+  2:45  warning  'Card' is defined but never used  no-unused-vars
+
+Γ£û 5 problems (0 errors, 5 warnings)
+
+node.exe : ESLint found too many 
+warnings (maximum: 0).
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpeci 
+   fied: (ESLint found to...s (maximu  
+  m: 0).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCo 
+   mmandError
+ 

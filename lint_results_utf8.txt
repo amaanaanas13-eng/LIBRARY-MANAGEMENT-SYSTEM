@@ -1,0 +1,42 @@
+﻿
+C:\Projects\LibraryProject\frontend\src\pages\Dashboard.js
+  39:8  warning  React Hook useEffect has a missing dependency: 'user'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Projects\LibraryProject\frontend\src\pages\Home.js
+  1:45  warning  'Table' is defined but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\admin\AdminAddStaff.js
+  2:24  warning  'Card' is defined but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\admin\AdminBooks.js
+  2:56  warning  'Col' is defined but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\admin\AdminEJournals.js
+  54:8  warning  React Hook useEffect has a missing dependency: 'loadData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Projects\LibraryProject\frontend\src\pages\admin\AdminIssueReturn.js
+  18:10  warning  'activeTab' is assigned a value but never used                                                           no-unused-vars
+  18:21  warning  'setActiveTab' is assigned a value but never used                                                        no-unused-vars
+  25:27  warning  React Hook useEffect has a missing dependency: 'load'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Projects\LibraryProject\frontend\src\pages\admin\AdminReports.js
+  66:11  warning  'utilizationRate' is assigned a value but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\staff\StaffIssueBook.js
+   2:45  warning  'Card' is defined but never used                                                                                                     no-unused-vars
+  74:8   warning  React Hook useEffect has missing dependencies: 'checkEligibility' and 'fetcher'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Projects\LibraryProject\frontend\src\pages\staff\StaffPendingRequests.js
+  3:28  warning  'Link' is defined but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\staff\StaffReturnBook.js
+  33:41  warning  React Hook useEffect has a missing dependency: 'fetchIssues'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Projects\LibraryProject\frontend\src\pages\staff\StaffStudentStatus.js
+  94:11  warning  'finePreview' is assigned a value but never used  no-unused-vars
+
+C:\Projects\LibraryProject\frontend\src\pages\student\StudentEJournals.js
+  2:34  warning  'Spinner' is defined but never used  no-unused-vars
+
+Γ£û 15 problems (0 errors, 15 warnings)
+

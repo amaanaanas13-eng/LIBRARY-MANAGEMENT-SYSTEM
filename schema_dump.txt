@@ -1,0 +1,112 @@
+
+--- login ---
+login_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+name (varchar(100)) - Null: NO, Key: , Default: None, Extra: 
+email (varchar(100)) - Null: NO, Key: UNI, Default: None, Extra: 
+password (varchar(255)) - Null: NO, Key: , Default: None, Extra: 
+role (enum('student','staff','admin')) - Null: NO, Key: , Default: None, Extra: 
+is_active (tinyint(1)) - Null: YES, Key: , Default: 1, Extra: 
+created_at (timestamp) - Null: YES, Key: , Default: CURRENT_TIMESTAMP, Extra: DEFAULT_GENERATED
+active (tinyint(1)) - Null: NO, Key: , Default: 1, Extra: 
+
+--- tbl_students ---
+student_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+fname (varchar(100)) - Null: YES, Key: , Default: None, Extra: 
+lname (varchar(100)) - Null: YES, Key: , Default: None, Extra: 
+phone (varchar(15)) - Null: YES, Key: , Default: None, Extra: 
+email (varchar(100)) - Null: YES, Key: UNI, Default: None, Extra: 
+admission_no (varchar(20)) - Null: YES, Key: UNI, Default: None, Extra: 
+course (varchar(50)) - Null: YES, Key: , Default: None, Extra: 
+admission_year (int) - Null: YES, Key: , Default: None, Extra: 
+reg_time (timestamp) - Null: NO, Key: , Default: CURRENT_TIMESTAMP, Extra: DEFAULT_GENERATED
+upd_time (timestamp) - Null: NO, Key: , Default: CURRENT_TIMESTAMP, Extra: DEFAULT_GENERATED on update CURRENT_TIMESTAMP
+log_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+
+--- tbl_books ---
+book_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+subcat_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+title (varchar(20)) - Null: NO, Key: , Default: None, Extra: 
+author (varchar(20)) - Null: NO, Key: , Default: None, Extra: 
+publisher (varchar(20)) - Null: YES, Key: , Default: None, Extra: 
+edition (varchar(20)) - Null: YES, Key: , Default: None, Extra: 
+isbn (varchar(20)) - Null: YES, Key: UNI, Default: None, Extra: 
+price (decimal(10,2)) - Null: YES, Key: , Default: 0.00, Extra: 
+total_stock (int) - Null: YES, Key: , Default: 0, Extra: 
+description (text) - Null: YES, Key: , Default: None, Extra: 
+book_image (text) - Null: YES, Key: , Default: None, Extra: 
+
+--- tbl_book_items ---
+item_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+book_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+book_no (int) - Null: NO, Key: UNI, Default: None, Extra: 
+status (enum('Available','Issued','Lost','Damaged')) - Null: NO, Key: , Default: Available, Extra: 
+added_date (date) - Null: NO, Key: , Default: None, Extra: 
+
+--- tbl_book_requests ---
+request_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+student_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+book_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+request_date (timestamp) - Null: NO, Key: , Default: CURRENT_TIMESTAMP, Extra: DEFAULT_GENERATED
+status (enum('Pending','Approved','Rejected','Fulfilled','Issued','Cancelled','Expired')) - Null: NO, Key: , Default: Pending, Extra: 
+shelf_no (varchar(50)) - Null: YES, Key: , Default: None, Extra: 
+pickup_deadline (date) - Null: YES, Key: , Default: None, Extra: 
+notification_seen (tinyint(1)) - Null: YES, Key: , Default: 0, Extra: 
+item_copy_no (int) - Null: YES, Key: , Default: None, Extra: 
+approved_date (timestamp) - Null: YES, Key: , Default: None, Extra: 
+remarks (text) - Null: YES, Key: , Default: None, Extra: 
+processed_date (timestamp) - Null: YES, Key: , Default: None, Extra: 
+
+--- tbl_issue ---
+issue_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+book_id (int) - Null: NO, Key: , Default: None, Extra: 
+user_id (int) - Null: NO, Key: , Default: None, Extra: 
+issue_date (datetime) - Null: YES, Key: , Default: CURRENT_TIMESTAMP, Extra: DEFAULT_GENERATED
+due_date (datetime) - Null: YES, Key: , Default: None, Extra: 
+return_date (datetime) - Null: YES, Key: , Default: None, Extra: 
+status (enum('Issued','Returned','Overdue')) - Null: YES, Key: , Default: Issued, Extra: 
+fine_amount (decimal(10,2)) - Null: YES, Key: , Default: 0.00, Extra: 
+notification_seen (tinyint(1)) - Null: YES, Key: , Default: 0, Extra: 
+
+--- tbl_return ---
+return_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+issue_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+return_date (date) - Null: NO, Key: , Default: None, Extra: 
+remarks (varchar(25)) - Null: YES, Key: , Default: None, Extra: 
+
+--- tbl_fine ---
+fine_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+amount (decimal(10,2)) - Null: NO, Key: , Default: None, Extra: 
+status (enum('Paid','Unpaid')) - Null: NO, Key: , Default: Unpaid, Extra: 
+return_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+
+--- tbl_policy ---
+policy_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+policy_type (varchar(50)) - Null: NO, Key: , Default: None, Extra: 
+policy_description (text) - Null: YES, Key: , Default: None, Extra: 
+updated_date (timestamp) - Null: NO, Key: , Default: CURRENT_TIMESTAMP, Extra: DEFAULT_GENERATED on update CURRENT_TIMESTAMP
+policy_value (varchar(50)) - Null: YES, Key: , Default: None, Extra: 
+
+--- tbl_ejournal ---
+ejournal_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+staff_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+title (varchar(255)) - Null: NO, Key: , Default: None, Extra: 
+link (text) - Null: YES, Key: , Default: None, Extra: 
+description (text) - Null: YES, Key: , Default: None, Extra: 
+subcat_id (int) - Null: YES, Key: MUL, Default: None, Extra: 
+subscription_start (date) - Null: YES, Key: , Default: None, Extra: 
+subscription_end (date) - Null: YES, Key: , Default: None, Extra: 
+file_path (varchar(255)) - Null: YES, Key: , Default: None, Extra: 
+ejournal_image (varchar(500)) - Null: YES, Key: , Default: None, Extra: 
+added_date (timestamp) - Null: NO, Key: , Default: CURRENT_TIMESTAMP, Extra: DEFAULT_GENERATED
+
+--- tbl_category ---
+cat_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+cat_name (varchar(50)) - Null: NO, Key: UNI, Default: None, Extra: 
+
+--- tbl_subcategory ---
+subcat_id (int) - Null: NO, Key: PRI, Default: None, Extra: auto_increment
+cat_id (int) - Null: NO, Key: MUL, Default: None, Extra: 
+subcat_name (varchar(25)) - Null: NO, Key: , Default: None, Extra: 
+call_number (varchar(50)) - Null: YES, Key: , Default: , Extra: 
+shelf_row (varchar(25)) - Null: YES, Key: , Default: , Extra: 
+shelf_column (varchar(25)) - Null: YES, Key: , Default: , Extra: 

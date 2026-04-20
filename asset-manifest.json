@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c7337f57.css",
+    "main.js": "/static/js/main.75cedcce.js",
+    "static/js/453.20359781.chunk.js": "/static/js/453.20359781.chunk.js",
+    "static/media/img4.png": "/static/media/img4.c10ebfa881bfcccb03e7.png",
+    "static/media/img5.png": "/static/media/img5.5ffca460be525a6bcd90.png",
+    "static/media/img3.png": "/static/media/img3.0feaac710ac8e3f1bf42.png",
+    "static/media/img1.jpg": "/static/media/img1.10bfc6d547a2fa76cc9b.jpg",
+    "static/media/main_hero.jpg": "/static/media/main_hero.31ed798fb87cff25e4bb.jpg",
+    "static/media/college_logo_new.png": "/static/media/college_logo_new.fad83266bf9bd410015a.png",
+    "index.html": "/index.html",
+    "main.c7337f57.css.map": "/static/css/main.c7337f57.css.map",
+    "main.75cedcce.js.map": "/static/js/main.75cedcce.js.map",
+    "453.20359781.chunk.js.map": "/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c7337f57.css",
+    "static/js/main.75cedcce.js"
+  ]
+}

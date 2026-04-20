@@ -1,0 +1,2 @@
+-- Superseded: column renames and backfill are handled by ensure_library_book_no_columns()
+-- in app.py. For optional manual SQL see 004_manual_legacy_to_book_no.sql.

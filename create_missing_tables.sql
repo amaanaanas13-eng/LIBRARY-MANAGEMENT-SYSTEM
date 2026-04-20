@@ -1,0 +1,5 @@
+-- Deprecated duplicate of older incremental DDL.
+-- Use schema_library_management.sql for the full, ordered schema.
+-- For live database cleanup (backup tables, test rows, column widths), run:
+--   python migrate_library_cleanup.py
+-- or execute library_db_cleanup.sql in MySQL Workbench.
